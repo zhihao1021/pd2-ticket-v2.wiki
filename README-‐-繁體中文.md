@@ -4,7 +4,7 @@
 
 
 [English en-US](./README-‐-English) |
-[繁體中文 zh-Hans](./README-‐-Traditional-Chinese)
+[繁體中文 zh-Hans](./README-‐-繁體中文)
 
 
 ## 介紹
