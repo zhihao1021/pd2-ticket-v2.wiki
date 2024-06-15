@@ -3,8 +3,8 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/zhihao1021/pd2-ticket-v2)](https://github.com/zhihao1021/pd2-ticket-v2/commit/master)
 
 
-[English en-US](./README%20-%20English) |
-[繁體中文 zh-Hans](./README.zh_Hans.md)
+[English en-US](./README-‐-English) |
+[繁體中文 zh-Hans](./README-‐-Traditional-Chinese)
 
 
 ## Introduction
