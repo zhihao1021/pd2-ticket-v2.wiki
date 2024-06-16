@@ -1,5 +1,3 @@
-# API 解釋
-
 [English en-US](./API-Interpretation-‐-English) |
 [繁體中文 zh-Hans](./API-Interpretation-‐-繁體中文)
 
