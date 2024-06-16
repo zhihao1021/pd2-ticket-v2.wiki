@@ -1,7 +1,7 @@
 # API Interpretation
 
-[English en-US](./API-Interpretation---English) |
-[繁體中文 zh-Hans](./API-Interpretation---繁體中文)
+[English en-US](./API-Interpretation-‐-English) |
+[繁體中文 zh-Hans](./API-Interpretation-‐-繁體中文)
 
 ## Authentication
 The API route which has 🔒 icon mean that this route need authentication.
