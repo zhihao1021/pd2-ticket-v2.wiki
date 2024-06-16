@@ -1,7 +1,7 @@
 # API 解釋
 
-[English en-US](./API-Interpretation---English) |
-[繁體中文 zh-Hans](./API-Interpretation---繁體中文)
+[English en-US](./API-Interpretation-‐-English) |
+[繁體中文 zh-Hans](./API-Interpretation-‐-繁體中文)
 
 ## 驗證
 有著 🔒 圖示的路由代表該路由需要進行驗證。
